@@ -22,7 +22,7 @@ p{font-size:14px;line-height:1.5;margin:6px 0}
 <body>
 <div id="panel">
 <p id="status" class="status">Preparando câmera…</p>
-<p>Permita o acesso à câmera e enquadre o marcador Hiro.</p>
+<p>Permita o acesso à câmera e enquadre a imagem do roteadir.</p>
 </div>
 <div id="hint">O roteador aparecerá quando o marcador for reconhecido.</div>
 <a-scene embedded arjs="sourceType: webcam; debugUIEnabled: false; trackingMethod: best;" vr-mode-ui="enabled:false" renderer="logarithmicDepthBuffer:true; colorManagement:true;" loading-screen="enabled:false">
@@ -44,9 +44,9 @@ p{font-size:14px;line-height:1.5;margin:6px 0}
 <a-entity camera></a-entity></a-scene>
 <script>
 const s=document.getElementById('status'),t=document.getElementById('target');
-window.addEventListener('camera-init',()=>{s.textContent='Câmera ativa — enquadre o marcador Hiro';s.className='status ok'});
+window.addEventListener('camera-init',()=>{s.textContent='Câmera ativa — enquadre a imagem do roteador';s.className='status ok'});
 window.addEventListener('camera-error',()=>{s.textContent='Não foi possível acessar a câmera. Verifique a permissão do navegador.';s.className='status err'});
-t.addEventListener('markerFound',()=>{s.textContent='Marcador reconhecido!';s.className='status ok'});
-t.addEventListener('markerLost',()=>{s.textContent='Marcador não detectado — enquadre o Hiro novamente.';s.className='status'});
+t.addEventListener('markerFound',()=>{s.textContent='Imagem reconhecido!';s.className='status ok'});
+t.addEventListener('markerLost',()=>{s.textContent='Imagem não detectada — enquadre o Hiro novamente.';s.className='status'});
 </script>
 </body></html>
