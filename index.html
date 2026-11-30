@@ -47,6 +47,6 @@ const s=document.getElementById('status'),t=document.getElementById('target');
 window.addEventListener('camera-init',()=>{s.textContent='Câmera ativa — enquadre a imagem do roteador';s.className='status ok'});
 window.addEventListener('camera-error',()=>{s.textContent='Não foi possível acessar a câmera. Verifique a permissão do navegador.';s.className='status err'});
 t.addEventListener('markerFound',()=>{s.textContent='Imagem reconhecido!';s.className='status ok'});
-t.addEventListener('markerLost',()=>{s.textContent='Imagem não detectada — enquadre o Hiro novamente.';s.className='status'});
+t.addEventListener('markerLost',()=>{s.textContent='Imagem não detectada — enquadre o novamente.';s.className='status'});
 </script>
 </body></html>
